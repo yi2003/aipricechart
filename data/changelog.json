@@ -1,5 +1,94 @@
 [
  {
+  "date": "2026-12-01",
+  "changes": [
+   {
+    "id": "amazon-ergo",
+    "name": "Amazon Ergo",
+    "provider": "Amazon",
+    "added": true
+   },
+   {
+    "id": "gemini-4-argon",
+    "name": "Gemini 4 Argon",
+    "provider": "Google",
+    "field": "input",
+    "from": 2,
+    "to": 4
+   },
+   {
+    "id": "gemini-4-argon",
+    "name": "Gemini 4 Argon",
+    "provider": "Google",
+    "field": "cached",
+    "from": 0.1,
+    "to": 0.2
+   },
+   {
+    "id": "gemini-4-argon",
+    "name": "Gemini 4 Argon",
+    "provider": "Google",
+    "field": "output",
+    "from": 10,
+    "to": 20
+   },
+   {
+    "id": "gemini-4-carbon",
+    "name": "Gemini 4 Carbon",
+    "provider": "Google",
+    "field": "input",
+    "from": 2,
+    "to": 4
+   },
+   {
+    "id": "gemini-4-carbon",
+    "name": "Gemini 4 Carbon",
+    "provider": "Google",
+    "field": "cached",
+    "from": 0.1,
+    "to": 0.2
+   },
+   {
+    "id": "gemini-4-carbon",
+    "name": "Gemini 4 Carbon",
+    "provider": "Google",
+    "field": "output",
+    "from": 10,
+    "to": 20
+   },
+   {
+    "id": "nemotron-3-5-rerank-1b",
+    "name": "Nemotron 3.5 Rerank 1B",
+    "provider": "NVIDIA",
+    "added": true
+   },
+   {
+    "id": "gpt-5-6-sol",
+    "name": "GPT-5.6 Sol",
+    "provider": "OpenAI",
+    "field": "input",
+    "from": 4,
+    "to": 5
+   },
+   {
+    "id": "gpt-5-6-sol",
+    "name": "GPT-5.6 Sol",
+    "provider": "OpenAI",
+    "field": "cached",
+    "from": 0.4,
+    "to": 0.5
+   },
+   {
+    "id": "gpt-5-6-sol",
+    "name": "GPT-5.6 Sol",
+    "provider": "OpenAI",
+    "field": "output",
+    "from": 20,
+    "to": 30
+   }
+  ]
+ },
+ {
   "date": "2026-11-30",
   "changes": [
    {
