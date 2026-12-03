@@ -1,5 +1,16 @@
 [
  {
+  "date": "2026-12-03",
+  "changes": [
+   {
+    "id": "minimax-m4",
+    "name": "MiniMax M4",
+    "provider": "MiniMax",
+    "added": true
+   }
+  ]
+ },
+ {
   "date": "2026-12-02",
   "changes": [
    {
